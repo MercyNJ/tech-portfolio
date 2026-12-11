@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mercy Njuguna — Full-Stack Engineer</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css', v=static_version('style.css')) }}">
     <link rel="icon"
-      type="image/jpeg"
-      href="{{ url_for('static', filename='images/profilepic.jpg') }}">
+      type="image/png"
+      href="{{ url_for('static', filename='images/favicon.png') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
 </head>
@@ -108,6 +108,7 @@
             <div class="hero-actions">
                 <a href="#portfolio" class="btn-primary">See My Work</a>
                 <a href="#contact" class="btn-ghost">Get In Touch</a>
+                <span class="hero-timezone">EAT · UTC+3 · Kenya</span>
             </div>
             <div class="hero-socials">
                 <a href="https://www.linkedin.com/in/mercy-njuguna/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
@@ -171,7 +172,7 @@
             <div class="about-grid">
                 <div class="about-photo-col">
                     <div class="about-photo-wrap">
-                        <img src="{{ url_for('static', filename='images/profilepic.png') }}" alt="Mercy Njuguna">
+                        <img src="{{ url_for('static', filename='images/profilepic.jpg') }}" alt="Mercy Njuguna">
                     </div>
                 </div>
                 <div class="about-text-col">
@@ -186,7 +187,7 @@
                     </p>
                     <div class="about-stats">
                         <div class="stat">
-                            <span class="stat-num">2+</span>
+                            <span class="stat-num">3+</span>
                             <span class="stat-label">Years Experience</span>
                         </div>
                         <div class="stat">
@@ -366,7 +367,6 @@
                         </div>
                         <div class="project-links">
                             <a href="https://inlightofeternity.co.ke" target="_blank" rel="noopener noreferrer">Visit Site →</a>
-                            <a href="https://github.com/MercyNJ/blog-app" target="_blank" rel="noopener noreferrer">GitHub →</a>
                         </div>
                     </div>
                 </div>

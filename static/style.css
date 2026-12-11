@@ -226,6 +226,16 @@ img { max-width: 100%; display: block; }
     gap: 16px;
     flex-wrap: wrap;
     margin-bottom: 48px;
+    align-items: center;
+}
+
+.hero-timezone {
+    color: #fff;
+    font-size: 15px;
+    font-weight: 900;
+    margin-left: 8px;
+    white-space: nowrap;
+    line-height: 1;
 }
 
 .hero-inner {
