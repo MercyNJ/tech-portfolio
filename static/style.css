@@ -378,8 +378,27 @@ img { max-width: 100%; display: block; }
 .about-grid {
     display: grid;
     grid-template-columns: 280px 1fr;
-    gap: 64px;
+    column-gap: 64px;
     align-items: center;
+}
+
+/* Photo column sits at the bottom of the text row, so the photo's bottom edge
+   follows the last paragraph however the text wraps. */
+.about-photo-col {
+    align-self: end;
+    margin-bottom: 23px;
+}
+.about-photo-col .section-eyebrow {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    padding-left: 4px; /* offsets trailing letter-spacing so it centres evenly */
+    text-align: center;
+    margin-bottom: 52px;
+}
+
+.about-text-col .section-heading {
+    font-size: clamp(26px, 3.4vw, 32px);
 }
 
 .about-photo-wrap {
@@ -411,6 +430,7 @@ img { max-width: 100%; display: block; }
 }
 
 .about-stats {
+    grid-column: 2;
     display: flex;
     gap: 32px;
     margin-top: 36px;
@@ -930,6 +950,8 @@ footer span {
         gap: 40px;
     }
     .about-photo-wrap img { height: 260px; }
+    .about-photo-col { margin-bottom: 0; }
+    .about-stats { grid-column: 1; margin-top: 0; }
     .about-stats { gap: 20px; }
     .stat-num { font-size: 28px; }
 
