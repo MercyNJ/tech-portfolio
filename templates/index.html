@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mercy Njuguna — Full-Stack Engineer</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css', v=static_version('style.css')) }}">
     <link rel="icon"
-      type="image/jpeg"
-      href="{{ url_for('static', filename='images/profilepic.jpg') }}">
+      type="image/png"
+      href="{{ url_for('static', filename='images/favicon.png') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
 </head>
@@ -67,6 +67,14 @@
                 <svg width="12" height="12" viewBox="0 0 24 24"
                     fill="none" stroke="currentColor" stroke-width="2"
                     style="vertical-align:middle;">
+                    <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path>
+                    <path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"></path>
+                </svg>
+                AI Engineer
+                •
+                <svg width="12" height="12" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2"
+                    style="vertical-align:middle;">
                     <circle cx="12" cy="12" r="3"></circle>
                     <path d="M12 2v4"></path>
                     <path d="M12 18v4"></path>
@@ -101,16 +109,17 @@
 
             </p>
             <h1 class="hero-heading">
-                Building software that connects systems,<br>
-                <span class="hero-accent">people, and business goals.</span>
+                Building intelligent software that connects<br>
+                systems, <span class="hero-accent">people, and business goals.</span>
             </h1>
-            <p class="hero-sub">I design and build web applications, backend services, API integrations, and deployment workflows that help organizations operate more efficiently and deliver better digital experiences.</p>
+            <p class="hero-sub">I design and build AI-powered solutions, backend services, API integrations, and deployment workflows that help organizations operate more efficiently and deliver better digital experiences.</p>
             <div class="hero-actions">
                 <a href="#portfolio" class="btn-primary">See My Work</a>
                 <a href="#contact" class="btn-ghost">Get In Touch</a>
+                <span class="hero-timezone">EAT · UTC+3 · Kenya</span>
             </div>
             <div class="hero-socials">
-                <a href="https://www.linkedin.com/in/mercy-njuguna/" target="_blank" rel="noopener noreferrer" rel="noopener noreferrer" aria-label="LinkedIn">
+                <a href="https://www.linkedin.com/in/mercy-njuguna/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
                 </a>
                 <a href="https://github.com/MercyNJ" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
@@ -170,33 +179,33 @@
         <div class="container">
             <div class="about-grid">
                 <div class="about-photo-col">
+                    <p class="section-eyebrow">About Me</p>
                     <div class="about-photo-wrap">
-                        <img src="{{ url_for('static', filename='images/profilepic.png') }}" alt="Mercy Njuguna">
+                        <img src="{{ url_for('static', filename='images/profilepic.jpg') }}" alt="Mercy Njuguna">
                     </div>
                 </div>
                 <div class="about-text-col">
-                    <p class="section-eyebrow">About Me</p>
                     <h2 class="section-heading">Building software that solves real business problems.</h2>
-                    <p>I am a Software Engineer with experience building web applications, backend services, API integrations, and enterprise systems. My work spans full-stack development, automated testing, client implementations, and production support.</p>
+                    <p>I am a Software Engineer with experience in AI engineering, building web applications, backend services, API integrations, enterprise systems, and AI-powered solutions. My work spans full-stack development, LLM integrations, AI assistant development, automated testing, client implementations, and production support.</p>
                     <p>
-                        I have delivered solutions using Python, Flask, JavaScript, React, Node.js, C#, Angular, PHP, and SQL-based technologies. I enjoy translating business requirements into scalable technical solutions that improve operational efficiency and user experience.
+                        I have delivered solutions using Python, Flask, JavaScript, React, Node.js, C#, Angular, PHP, and SQL-based technologies, alongside large language models and AI development tools. I enjoy translating business requirements into scalable technical solutions that improve operational efficiency and user experience.
                     </p>
                     <p>
                         My background in both business and technology enables me to bridge the gap between technical implementation and business objectives, helping teams deliver software that creates measurable value.
                     </p>
-                    <div class="about-stats">
-                        <div class="stat">
-                            <span class="stat-num">2+</span>
-                            <span class="stat-label">Years Experience</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-num">4</span>
-                            <span class="stat-label">Engineering Roles</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-num">Production</span>
-                            <span class="stat-label">Systems</span>
-                        </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-num">3+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num">5</span>
+                        <span class="stat-label">Engineering Roles</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num">Production</span>
+                        <span class="stat-label">Systems</span>
                     </div>
                 </div>
             </div>
@@ -213,15 +222,15 @@
                     <div class="expertise-icon">
                         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
                     </div>
-                    <h3>Backend Engineering</h3>
-                    <p>Building robust, scalable server-side systems using Python (Flask), Node.js, PHP (Laravel), C#, and .NET. From API design to database optimization.</p>
+                    <h3>Full-Stack Engineering</h3>
+                    <p>Building scalable web applications across the frontend and backend using React, Angular, Python (Flask), Node.js, PHP (Laravel), C#, and .NET. From intuitive user interfaces to robust server-side systems and database optimization.</p>
                 </div>
                 <div class="expertise-card">
                     <div class="expertise-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
                     </div>
-                    <h3>Frontend Development</h3>
-                    <p>Crafting responsive, intuitive interfaces with React, Angular, and modern HTML/CSS that users actually enjoy navigating.</p>
+                    <h3>AI Engineering</h3>
+                    <p>Designing and developing AI-powered applications, intelligent assistants, and LLM integrations. Working with large language models, prompt engineering, and AI-assisted development workflows to build practical solutions.</p>
                 </div>
                 <div class="expertise-card">
                     <div class="expertise-icon">
@@ -254,6 +263,37 @@
             </div>
 
             <div class="experience-scroll">
+
+                <!-- Croowy GmbH -->
+                <div class="experience-card reveal">
+                    <span class="experience-date">Dec 2026 – Present</span>
+
+                    <span class="experience-tag">Full-Stack & AI</span>
+
+                    <h3>Full-Stack Software Engineer & AI Product Engineer</h3>
+
+                    <p class="experience-company">Croowy GmbH</p>
+
+                    <ul>
+                        <li>Lead the design, development, and rapid delivery of software products and AI-powered features using modern engineering workflows.</li>
+
+                        <li>Design and develop AI assistants and LLM-powered applications, integrating large language models, prompt engineering, and AI capabilities into practical business solutions.</li>
+
+                        <li>Build and maintain scalable web applications using React.js, PHP/Laravel, and Node.js, developing robust backend services and APIs.</li>
+
+                        <li>Design scalable cloud architectures and reliable integrations to support production-ready applications and AI-driven solutions.</li>
+
+                        <li>Leverage AI-assisted development tools such as Claude Code to accelerate engineering workflows, improve productivity, and streamline feature delivery.</li>
+
+                        <li>Translate customer needs and business objectives into clear technical requirements, actionable specifications, and development priorities.</li>
+
+                        <li>Collaborate with stakeholders to shape product direction and take features from initial concept through development, deployment, and rollout.</li>
+
+                        <li>Maintain high standards of code quality, application performance, AI solution reliability, and UI/UX without compromising delivery speed.</li>
+
+                        <li>Communicate technical solutions clearly to technical and non-technical stakeholders, helping refine requirements and guide product decisions.</li>
+                    </ul>
+                </div>
 
                 <!-- Identify Africa -->
                 <div class="experience-card reveal">
@@ -366,7 +406,6 @@
                         </div>
                         <div class="project-links">
                             <a href="https://inlightofeternity.co.ke" target="_blank" rel="noopener noreferrer">Visit Site →</a>
-                            <a href="https://github.com/MercyNJ/blog-app" target="_blank" rel="noopener noreferrer">GitHub →</a>
                         </div>
                     </div>
                 </div>
@@ -400,6 +439,15 @@
             <p class="section-eyebrow center">Background</p>
             <h2 class="section-heading center">Education & Certifications</h2>
             <div class="creds-grid">
+                <div class="cred-card reveal">
+                    <div class="cred-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+                    </div>
+                    <div>
+                        <h3>AI Engineering Mastery</h3>
+                        <p class="cred-sub">Ivy Code Academy · December 2026</p>
+                    </div>
+                </div>
                 <div class="cred-card reveal">
                     <div class="cred-icon">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
@@ -437,7 +485,7 @@
             <div class="contact-inner">
                 <p class="section-eyebrow center">Get In Touch</p>
                 <h2 class="contact-heading">Let's build something great together.</h2>
-                <p class="contact-sub">Interested in collaborating, hiring, or just want to connect? I'd love to hear from you.</p>
+                <p class="contact-sub">Interested in collaborating on a project or exploring opportunities to work together? I'd love to hear from you.</p>
                 <a href="mailto:mercinjuguna@gmail.com" class="btn-primary btn-large">Email Me</a>
                 <p class="contact-email">
                     Or email me directly at

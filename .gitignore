@@ -1,5 +1,5 @@
 # Python virtual environment
-portfolio/venv/
+portfolio/
 venv/
 env/
 tech_env/
@@ -28,3 +28,6 @@ portfolio/__pycache__/
 portfolio/share/
 
 
+
+# Archives / backups
+*.zip
